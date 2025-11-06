@@ -202,7 +202,7 @@
             };
             
             // URL вашего Google Apps Script (замените на реальный)
-            const SCRIPT_URL = 'https://script.google.com/macros/s/ВАШ_SCRIPT_ID/exec';
+            const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxOGu4G0WPEOLOv-92fNSq0I3l2E17N3N7ORr6BaARh7SCb6AxYtEEuZX_D_lKKB08F/exec';
             
             fetch(SCRIPT_URL, {
                 method: 'POST',
